@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aadhaar OCR Verification - Admin Portal</title>
+    <!-- Google Fonts Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #6366f1;
+            --primary-hover: #4f46e5;
+            --background-color: #f8fafc;
+            --surface-color: #ffffff;
+            --surface-hover: #f1f5f9;
+            --text-primary: #1e293b;
+            --text-secondary: #64748b;
+            --border-color: #e2e8f0;
+            --danger-color: #ef4444;
+            --success-color: #10b981;
+            --font-family: 'Inter', sans-serif;
+        }
+
+        body.dark-theme {
+            --background-color: #0f172a;
+            --surface-color: #1e293b;
+            --surface-hover: #334155;
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --border-color: #334155;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-family);
+            background-color: var(--background-color);
+            color: var(--text-primary);
+            padding: 2rem;
+            min-height: 100vh;
+            line-height: 1.5;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 1rem;
+        }
+
+        .title-area h1 {
+            font-size: 1.875rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .subtitle {
+            color: var(--text-secondary);
+            margin-top: 0.25rem;
+            font-size: 0.95rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+            align-items: start;
+        }
+
+        .card {
+            background-color: var(--surface-color);
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            padding: 2rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+            min-height: 450px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card-title {
+            font-size: 1.2rem;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+
+        /* Drag & Drop */
+        .dropzone {
+            flex: 1;
+            border: 2px dashed var(--border-color);
+            background-color: var(--background-color);
+            border-radius: 12px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 3rem 2rem;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .dropzone.dragover {
+            border-color: var(--primary-color);
+            background-color: var(--surface-hover);
+            transform: scale(1.01);
+        }
+
+        .upload-icon {
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            background-color: var(--surface-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1rem;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+            color: var(--primary-color);
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .dropzone h4 {
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+
+        .dropzone p {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.6rem 1.2rem;
+            border-radius: 8px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            border: none;
+            font-size: 0.95rem;
+        }
+
+        .btn-primary {
+            background-color: var(--primary-color);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-hover);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            border: 1px solid var(--border-color);
+            color: var(--text-primary);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--surface-hover);
+        }
+
+        /* Preview Area */
+        .preview-container {
+            display: none;
+            flex-direction: column;
+            gap: 1.5rem;
+            flex: 1;
+        }
+
+        .preview-frame {
+            position: relative;
+            flex: 1;
+            border-radius: 12px;
+            background-color: var(--background-color);
+            border: 1px solid var(--border-color);
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 280px;
+            max-height: 340px;
+        }
+
+        .preview-img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+
+        .preview-pdf {
+            display: none;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .preview-pdf-icon {
+            font-size: 48px;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .file-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* Loading / Scanning state */
+        .loading-container {
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            flex: 1;
+            padding: 2rem;
+        }
+
+        .spinner {
+            width: 50px;
+            height: 50px;
+            border: 3px solid var(--border-color);
+            border-bottom-color: var(--primary-color);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin-bottom: 1.5rem;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .phase-text {
+            color: var(--primary-color);
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+
+        /* Empty State */
+        .empty-state {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-secondary);
+            border: 1px dashed var(--border-color);
+            borderRadius: 12px;
+            padding: 2rem;
+            text-align: center;
+            background-color: var(--background-color);
+            border-radius: 8px;
+        }
+
+        /* Results layout */
+        .results-container {
+            display: none;
+            flex-direction: column;
+            gap: 1.5rem;
+            flex: 1;
+        }
+
+        .status-banner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0.75rem 1rem;
+            background-color: rgba(16, 185, 129, 0.08);
+            border-radius: 8px;
+            border: 1px solid rgba(16, 185, 129, 0.2);
+            color: var(--success-color);
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .source-badge {
+            font-size: 0.75rem;
+            padding: 0.2rem 0.6rem;
+            background-color: rgba(99, 102, 241, 0.1);
+            color: var(--primary-color);
+            border-radius: 4px;
+            font-weight: 600;
+        }
+
+        .data-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .data-row {
+            display: flex;
+            gap: 1rem;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 0.75rem;
+            align-items: center;
+        }
+
+        .data-label {
+            color: var(--text-secondary);
+            width: 30%;
+            font-weight: 500;
+        }
+
+        .data-val {
+            color: var(--text-primary);
+            font-weight: 600;
+            width: 70%;
+        }
+
+        .data-val.monospace {
+            font-family: monospace;
+            font-size: 1.1rem;
+            letter-spacing: 0.05em;
+        }
+
+        .copy-btn {
+            background: none;
+            border: none;
+            color: var(--text-secondary);
+            cursor: pointer;
+            padding: 0.2rem;
+            margin-left: 0.5rem;
+        }
+
+        .copy-btn:hover {
+            color: var(--primary-color);
+        }
+
+        .notice-card {
+            font-size: 0.75rem;
+            color: var(--text-secondary);
+            margin-top: auto;
+            padding: 0.75rem 1rem;
+            background-color: var(--background-color);
+            border-radius: 6px;
+            border: 1px solid var(--border-color);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        /* Toast notifications */
+        .toast {
+            position: fixed;
+            top: 20px;
+            right: -300px;
+            background-color: var(--success-color);
+            color: white;
+            padding: 1rem 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.2);
+            font-weight: 600;
+            transition: right 0.4s ease;
+            z-index: 10000;
+        }
+
+        .toast.show {
+            right: 20px;
+        }
+
+        .toast.error {
+            background-color: var(--danger-color);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Toast Alert Box -->
+    <div id="toast" class="toast">File processed successfully!</div>
+
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="title-area">
+                <h1>Aadhaar OCR Verification</h1>
+                <p class="subtitle">Securely scan and verify Aadhaar credentials using our advanced AI document OCR parsing engine.</p>
+            </div>
+            <button id="reset-btn" class="btn btn-secondary" style="display: none;">Reset Form</button>
+        </header>
+
+        <!-- Main Grid Area -->
+        <main class="grid">
+            
+            <!-- Upload Panel -->
+            <section class="card">
+                <h3 class="card-title">1. Secure Document Upload</h3>
+                
+                <!-- Upload Dropzone -->
+                <div id="dropzone" class="dropzone">
+                    <div class="upload-icon">↑</div>
+                    <h4>Drag & Drop Aadhaar Card</h4>
+                    <p>Supports JPEG, PNG images or PDF documents (Max 5 MB)</p>
+                    <button type="button" class="btn btn-primary">Browse Files</button>
+                    <input type="file" id="file-input" style="display: none;" accept=".jpg,.jpeg,.png,.pdf">
+                </div>
+
+                <!-- Preview Block -->
+                <div id="preview-container" class="preview-container">
+                    <div class="preview-frame">
+                        <img id="preview-img" class="preview-img" src="" alt="Aadhaar Preview">
+                        <div id="preview-pdf" class="preview-pdf">
+                            <div class="preview-pdf-icon">📄</div>
+                            <h4 id="pdf-name">document.pdf</h4>
+                            <p style="color: var(--text-secondary); font-size: 0.85rem;" id="pdf-size">120 KB</p>
+                        </div>
+                    </div>
+                    <div class="file-meta">
+                        <div>
+                            <h5 id="file-name" style="font-weight: 600; font-size: 0.95rem;">aadhar_front.jpg</h5>
+                            <p id="file-details" style="color: var(--text-secondary); font-size: 0.8rem;">1.2 MB • JPG Image</p>
+                        </div>
+                        <button id="verify-btn" class="btn btn-primary">Start Verification</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Results Panel -->
+            <section class="card">
+                <h3 class="card-title">2. Extraction & Verification Result</h3>
+                
+                <!-- Empty State -->
+                <div id="empty-state" class="empty-state">
+                    <div style="font-size: 40px; margin-bottom: 1rem; opacity: 0.6;">🛡️</div>
+                    <h4 style="font-weight: 600; color: var(--text-primary); margin-bottom: 0.5rem;">No Extracted Data</h4>
+                    <p style="font-size: 0.9rem; max-width: 300px; color: var(--text-secondary);">
+                        Upload an Aadhaar card document and click <strong>Start Verification</strong> to view parsed details.
+                    </p>
+                </div>
+
+                <!-- Loader Block -->
+                <div id="loading-container" class="loading-container">
+                    <div class="spinner"></div>
+                    <h4 style="font-weight: 600; color: var(--text-primary); margin-bottom: 0.5rem;">Processing Document</h4>
+                    <p id="phase-text" class="phase-text">Uploading secure file...</p>
+                </div>
+
+                <!-- Results Output Block -->
+                <div id="results-container" class="results-container">
+                    <div class="status-banner">
+                        <span>✓ Verified Successfully</span>
+                        <span id="source-badge" class="source-badge">OpenBharatOCR</span>
+                    </div>
+
+                    <div class="data-list">
+                        <div class="data-row">
+                            <div class="data-label">Full Name</div>
+                            <div id="res-name" class="data-val">Aarav Sharma</div>
+                        </div>
+                        <div class="data-row">
+                            <div class="data-label">Aadhaar Number</div>
+                            <div class="data-val monospace" style="display: flex; align-items: center; justify-content: space-between;">
+                                <span id="res-aadhaar">3689 4215 9704</span>
+                                <button id="copy-aadhaar-btn" class="copy-btn" title="Copy Number">📋</button>
+                            </div>
+                        </div>
+                        <div class="data-row">
+                            <div class="data-label">Date of Birth</div>
+                            <div id="res-dob" class="data-val">12/08/1990</div>
+                        </div>
+                        <div class="data-row">
+                            <div class="data-label">Gender</div>
+                            <div id="res-gender" class="data-val">Male</div>
+                        </div>
+                        <div class="data-row" style="border-bottom: none;">
+                            <div class="data-label">Address</div>
+                            <div id="res-address" class="data-val" style="font-size: 0.9rem; line-height: 1.4;">H.No. 45, Sector 15, Dwarka, New Delhi - 110075</div>
+                        </div>
+                    </div>
+
+                    <div class="notice-card">
+                        <span>🔒 Security Note: This document is processed in memory and never written permanently to the database. All temporary cache data has been securely deleted.</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Load Controller Script -->
+    <script src="../js/ocr.controller.js"></script>
+</body>
+</html>

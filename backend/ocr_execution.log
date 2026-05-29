@@ -1,0 +1,1251 @@
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmp5xfzqq31.jpg
+Original Name: random_user_photo.jpeg
+Return Code: 1
+Stdout (first 500 chars): 
+Stderr: C:\Users\Bharath kumar reddy\Desktop\User Management\backend\ocr_native.ps1 : OCR Execution failed: Exception calling 
+"Invoke" with "2" argument(s): "The component cannot be found. (Exception from HRESULT: 0x88982F50)"
+    + CategoryInfo          : NotSpecified: (:) [Write-Error], WriteErrorException
+    + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.WriteErrorException,ocr_native.ps1
+ 
+
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmp5xfzqq31.jpg
+Original Name: Bharat_AADHAR.jpeg
+Return Code: 1
+Stdout (first 500 chars): 
+Stderr: C:\Users\Bharath kumar reddy\Desktop\User Management\backend\ocr_native.ps1 : OCR Execution failed: Exception calling 
+"Invoke" with "2" argument(s): "The component cannot be found. (Exception from HRESULT: 0x88982F50)"
+    + CategoryInfo          : NotSpecified: (:) [Write-Error], WriteErrorException
+    + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.WriteErrorException,ocr_native.ps1
+ 
+
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmp5xfzqq31.jpg
+Original Name: priya_sharma_aadhar.png
+Return Code: 1
+Stdout (first 500 chars): 
+Stderr: C:\Users\Bharath kumar reddy\Desktop\User Management\backend\ocr_native.ps1 : OCR Execution failed: Exception calling 
+"Invoke" with "2" argument(s): "The component cannot be found. (Exception from HRESULT: 0x88982F50)"
+    + CategoryInfo          : NotSpecified: (:) [Write-Error], WriteErrorException
+    + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.WriteErrorException,ocr_native.ps1
+ 
+
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpx_sgaucn.jpeg
+Original Name: Bharat_AADHAR.jpeg
+Return Code: 1
+Stdout (first 500 chars): 
+Stderr: C:\Users\Bharath kumar reddy\Desktop\User 
+Management\backend\ocr_native.ps1 : OCR Execution failed: 
+Exception calling "Invoke" with "2" argument(s): "The component 
+cannot be found. (Exception from HRESULT: 0x88982F50)"
+    + CategoryInfo          : NotSpecified: (:) [Write-Error], W 
+   riteErrorException
+    + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.Writ 
+   eErrorException,ocr_native.ps1
+ 
+
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmp9b3lyry8.jpeg
+Original Name: WhatsApp Image 2026-04-30 at 11.44.28 AM.jpeg
+Return Code: 0
+Stdout (first 500 chars): Govern:nent of India Sirisetty Siva Prasad &DOB: 25/06/2002 MALE 3341 3347 2177 VID : 9105 2240 9885 3168
+
+Stderr: 
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpjeu8ft10.jpeg
+Original Name: WhatsApp Image 2026-04-30 at 11.43.53 AM.jpeg
+Return Code: 0
+Stdout (first 500 chars): -orru-rv 4Jso Government of India epod togo;.D Unique Identification Authority of India 0+5/ Enrolment No.: 2824/02071/25107 To Somala Sai Pavan Kumar SIC): Somala Sanjeeva Reddy 1/9 cuddapah Andhra Pradesh  516293 9390544378 / Your Aadhaar No. : 8625 3325 6604 vro : 9114 8155 2252 2217 e-9G306, Somala Sai Pavan Kumar Reddy 8/DOB. 16/02/2002 MALE 8625 3325 6604 AADHAAR 1 INFORMATION OR XML/u* PVC 12 (VIDE 004 *006 0b Aadhaar is a proof of identity, not Of citizenship. Aadhaar is unique and sec
+Stderr: 
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmp170lele6.jpeg
+Original Name: AAdhar_GovarthanNMIT.jpeg
+Return Code: 0
+Stdout (first 500 chars): Atla Govardhana Reddy DOB. OW1993 2389 5415 4119 040b,
+
+Stderr: 
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpiy_ql80u.pdf
+Original Name: aadhar.pdf
+Return Code: 1
+Stdout (first 500 chars): 
+Stderr: C:\Users\Bharath kumar reddy\Desktop\User 
+Management\backend\ocr_native.ps1 : OCR Execution failed: 
+Exception calling "Invoke" with "2" argument(s): "The component 
+cannot be found. (Exception from HRESULT: 0x88982F50)"
+    + CategoryInfo          : NotSpecified: (:) [Write-Error], W 
+   riteErrorException
+    + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.Writ 
+   eErrorException,ocr_native.ps1
+ 
+
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpde8lqab7.pdf
+Original Name: aadhar.pdf
+Return Code: 1
+Stdout (first 500 chars): 
+Stderr: C:\Users\Bharath kumar reddy\Desktop\User 
+Management\backend\ocr_native.ps1 : OCR Execution failed: 
+Exception calling "Invoke" with "2" argument(s): "The component 
+cannot be found. (Exception from HRESULT: 0x88982F50)"
+    + CategoryInfo          : NotSpecified: (:) [Write-Error], W 
+   riteErrorException
+    + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.Writ 
+   eErrorException,ocr_native.ps1
+ 
+
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmppnipsxmu.pdf
+Original Name: aadhar.pdf
+Return Code: 1
+Stdout (first 500 chars): 
+Stderr: C:\Users\Bharath kumar reddy\Desktop\User 
+Management\backend\ocr_native.ps1 : OCR Execution failed: 
+Exception calling "Invoke" with "2" argument(s): "The component 
+cannot be found. (Exception from HRESULT: 0x88982F50)"
+    + CategoryInfo          : NotSpecified: (:) [Write-Error], W 
+   riteErrorException
+    + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.Writ 
+   eErrorException,ocr_native.ps1
+ 
+
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpckozuqzo.pdf
+Original Name: aadhar.pdf
+Return Code: 1
+Stdout (first 500 chars): 
+Stderr: C:\Users\Bharath kumar reddy\Desktop\User 
+Management\backend\ocr_native.ps1 : OCR Execution failed: 
+Exception calling "Invoke" with "2" argument(s): "The component 
+cannot be found. (Exception from HRESULT: 0x88982F50)"
+    + CategoryInfo          : NotSpecified: (:) [Write-Error], W 
+   riteErrorException
+    + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.Writ 
+   eErrorException,ocr_native.ps1
+ 
+
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpr4kqgw5r.jpeg
+Original Name: WhatsApp Image 2026-04-30 at 11.43.53 AM.jpeg
+Return Code: 0
+Stdout (first 500 chars): -orru-rv 4Jso Government of India epod togo;.D Unique Identification Authority of India 0+5/ Enrolment No.: 2824/02071/25107 To Somala Sai Pavan Kumar SIC): Somala Sanjeeva Reddy 1/9 cuddapah Andhra Pradesh  516293 9390544378 / Your Aadhaar No. : 8625 3325 6604 vro : 9114 8155 2252 2217 e-9G306, Somala Sai Pavan Kumar Reddy 8/DOB. 16/02/2002 MALE 8625 3325 6604 AADHAAR 1 INFORMATION OR XML/u* PVC 12 (VIDE 004 *006 0b Aadhaar is a proof of identity, not Of citizenship. Aadhaar is unique and sec
+Stderr: 
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpqs5kwes1.pdf
+Original Name: aadhar.pdf
+Return Code: 1
+Stdout (first 500 chars): 
+Stderr: C:\Users\Bharath kumar reddy\Desktop\User 
+Management\backend\ocr_native.ps1 : OCR Execution failed: 
+Exception calling "Invoke" with "2" argument(s): "The component 
+cannot be found. (Exception from HRESULT: 0x88982F50)"
+    + CategoryInfo          : NotSpecified: (:) [Write-Error], W 
+   riteErrorException
+    + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.Writ 
+   eErrorException,ocr_native.ps1
+ 
+
+
+--- OCR RUN ---
+Image: c:\Users\Bharath kumar reddy\Desktop\aadhar.pdf
+Original Name: 
+Return Code: 0
+Stdout (first 500 chars): so Government of India etre3 Unique Identification Authority of India Enrolment NO.: 0651/30097/72536 To 456 di Madd revula Bharath urnar Reddy Maddirevula Venkata Rami Retkiy. VTC: Kuppam. PO: Kuppam, District: Y. S. R, State: Andhra Pradesh. PIN Code: 516259, Mobile: 9701755846 esg6 / Your Aadhaar No. : 7133 4375 1665 VID : 9134 4306 7016 4333 e-9G30b, *800 OSS MaddirevtAa Bharath mar Re&iy 36100B: 16/072003 QR XML Aadhaar is proof of identity, not of citizenship Or date of birth, 't should b
+Stderr: 
+
+--- OCR RUN ---
+Image: c:\Users\Bharath kumar reddy\Desktop\aadhar.pdf
+Original Name: 
+Return Code: 0
+Stdout (first 500 chars): so Government of India etre3 Unique Identification Authority of India Enrolment NO.: 0651/30097/72536 To 456 di Madd revula Bharath urnar Reddy Maddirevula Venkata Rami Retkiy. VTC: Kuppam. PO: Kuppam, District: Y. S. R, State: Andhra Pradesh. PIN Code: 516259, Mobile: 9701755846 esg6 / Your Aadhaar No. : 7133 4375 1665 VID : 9134 4306 7016 4333 e-9G30b, *800 OSS MaddirevtAa Bharath mar Re&iy 36100B: 16/072003 QR XML Aadhaar is proof of identity, not of citizenship Or date of birth, 't should b
+Stderr: 
+
+--- OCR RUN ---
+Image: c:\Users\Bharath kumar reddy\Desktop\aadhar.pdf
+Original Name: 
+Return Code: 0
+Stdout (first 500 chars): so
+Government of India
+etre3
+Unique Identification Authority of India
+Enrolment NO.: 0651/30097/72536
+To
+456 di
+Madd revula Bharath urnar Reddy
+Maddirevula Venkata Rami Retkiy.
+VTC: Kuppam.
+PO: Kuppam,
+District: Y. S. R,
+State: Andhra Pradesh.
+PIN Code: 516259,
+Mobile: 9701755846
+esg6 / Your Aadhaar No. :
+7133 4375 1665
+VID : 9134 4306 7016 4333
+e-9G30b,
+*800 OSS
+MaddirevtAa Bharath mar Re&iy
+36100B: 16/072003
+QR XML
+Aadhaar is proof of identity, not of citizenship
+Or date of birth, 't should b
+Stderr: 
+
+--- OCR RUN ---
+Image: c:\Users\Bharath kumar reddy\Desktop\aadhar.pdf
+Original Name: 
+Return Code: 0
+Stdout (first 500 chars): so
+Government of India
+etre3
+Unique Identification Authority of India
+Enrolment NO.: 0651/30097/72536
+To
+456 di
+Madd revula Bharath urnar Reddy
+Maddirevula Venkata Rami Retkiy.
+VTC: Kuppam.
+PO: Kuppam,
+District: Y. S. R,
+State: Andhra Pradesh.
+PIN Code: 516259,
+Mobile: 9701755846
+esg6 / Your Aadhaar No. :
+7133 4375 1665
+VID : 9134 4306 7016 4333
+e-9G30b,
+*800 OSS
+MaddirevtAa Bharath mar Re&iy
+36100B: 16/072003
+QR XML
+Aadhaar is proof of identity, not of citizenship
+Or date of birth, 't should b
+Stderr: 
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmporcn8nae.jpeg
+Original Name: Bharat_AADHAR.jpeg
+Return Code: 1
+Stdout (first 500 chars): 
+Stderr: C:\Users\Bharath kumar reddy\Desktop\User 
+Management\backend\ocr_native.ps1 : OCR Execution failed: 
+Exception calling "Invoke" with "2" argument(s): "The component 
+cannot be found. (Exception from HRESULT: 0x88982F50)"
+    + CategoryInfo          : NotSpecified: (:) [Write-Error], W 
+   riteErrorException
+    + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.Writ 
+   eErrorException,ocr_native.ps1
+ 
+
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpkiydmqzi.pdf
+Original Name: aadhar.pdf
+Return Code: 0
+Stdout (first 500 chars): so
+Government of India
+etre3
+Unique Identification Authority of India
+Enrolment NO.: 0651/30097/72536
+To
+456 di
+Madd revula Bharath urnar Reddy
+Maddirevula Venkata Rami Retkiy.
+VTC: Kuppam.
+PO: Kuppam,
+District: Y. S. R,
+State: Andhra Pradesh.
+PIN Code: 516259,
+Mobile: 9701755846
+esg6 / Your Aadhaar No. :
+7133 4375 1665
+VID : 9134 4306 7016 4333
+e-9G30b,
+*800 OSS
+MaddirevtAa Bharath mar Re&iy
+36100B: 16/072003
+QR XML
+Aadhaar is proof of identity, not of citizenship
+Or date of birth, 't should b
+Stderr: 
+
+--- OCR RUN ---
+Image: c:\Users\Bharath kumar reddy\Desktop\aadhar.pdf
+Original Name: 
+Return Code: 0
+Stdout (first 500 chars): so
+Government of India
+etre3
+Unique Identification Authority of India
+Enrolment NO.: 0651/30097/72536
+To
+456 di
+Madd revula Bharath urnar Reddy
+Maddirevula Venkata Rami Retkiy.
+VTC: Kuppam.
+PO: Kuppam,
+District: Y. S. R,
+State: Andhra Pradesh.
+PIN Code: 516259,
+Mobile: 9701755846
+esg6 / Your Aadhaar No. :
+7133 4375 1665
+VID : 9134 4306 7016 4333
+e-9G30b,
+*800 OSS
+MaddirevtAa Bharath mar Re&iy
+36100B: 16/072003
+QR XML
+Aadhaar is proof of identity, not of citizenship
+Or date of birth, 't should b
+Stderr: 
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmp7d5z7_n8.pdf
+Original Name: aadhar.pdf
+Return Code: 0
+Stdout (first 500 chars): so
+Government of India
+etre3
+Unique Identification Authority of India
+Enrolment NO.: 0651/30097/72536
+To
+456 di
+Madd revula Bharath urnar Reddy
+Maddirevula Venkata Rami Retkiy.
+VTC: Kuppam.
+PO: Kuppam,
+District: Y. S. R,
+State: Andhra Pradesh.
+PIN Code: 516259,
+Mobile: 9701755846
+esg6 / Your Aadhaar No. :
+7133 4375 1665
+VID : 9134 4306 7016 4333
+e-9G30b,
+*800 OSS
+MaddirevtAa Bharath mar Re&iy
+36100B: 16/072003
+QR XML
+Aadhaar is proof of identity, not of citizenship
+Or date of birth, 't should b
+Stderr: 
+
+--- OCR RUN ---
+Image: c:\Users\Bharath kumar reddy\Desktop\aadhar.pdf
+Original Name: 
+Return Code: 0
+Stdout (first 500 chars): so
+Government of India
+etre3
+Unique Identification Authority of India
+Enrolment NO.: 0651/30097/72536
+To
+456 di
+Madd revula Bharath urnar Reddy
+Maddirevula Venkata Rami Retkiy.
+VTC: Kuppam.
+PO: Kuppam,
+District: Y. S. R,
+State: Andhra Pradesh.
+PIN Code: 516259,
+Mobile: 9701755846
+esg6 / Your Aadhaar No. :
+7133 4375 1665
+VID : 9134 4306 7016 4333
+e-9G30b,
+*800 OSS
+MaddirevtAa Bharath mar Re&iy
+36100B: 16/072003
+QR XML
+Aadhaar is proof of identity, not of citizenship
+Or date of birth, 't should b
+Stderr: 
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpqxaob0sl.pdf
+Original Name: aadhar.pdf
+Return Code: 0
+Stdout (first 500 chars): so
+Government of India
+etre3
+Unique Identification Authority of India
+Enrolment NO.: 0651/30097/72536
+To
+456 di
+Madd revula Bharath urnar Reddy
+Maddirevula Venkata Rami Retkiy.
+VTC: Kuppam.
+PO: Kuppam,
+District: Y. S. R,
+State: Andhra Pradesh.
+PIN Code: 516259,
+Mobile: 9701755846
+esg6 / Your Aadhaar No. :
+7133 4375 1665
+VID : 9134 4306 7016 4333
+e-9G30b,
+*800 OSS
+MaddirevtAa Bharath mar Re&iy
+36100B: 16/072003
+QR XML
+Aadhaar is proof of identity, not of citizenship
+Or date of birth, 't should b
+Stderr: 
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpa12xhx8b.pdf
+Original Name: aadhar.pdf
+Return Code: 0
+Stdout (first 500 chars): so
+Government of India
+etre3
+Unique Identification Authority of India
+Enrolment NO.: 0651/30097/72536
+To
+456 di
+Madd revula Bharath urnar Reddy
+Maddirevula Venkata Rami Retkiy.
+VTC: Kuppam.
+PO: Kuppam,
+District: Y. S. R,
+State: Andhra Pradesh.
+PIN Code: 516259,
+Mobile: 9701755846
+esg6 / Your Aadhaar No. :
+7133 4375 1665
+VID : 9134 4306 7016 4333
+e-9G30b,
+*800 OSS
+MaddirevtAa Bharath mar Re&iy
+36100B: 16/072003
+QR XML
+Aadhaar is proof of identity, not of citizenship
+Or date of birth, 't should b
+Stderr: 
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpyfn9ximr.jpeg
+Original Name: WhatsApp Image 2026-04-30 at 11.43.53 AM.jpeg
+Return Code: 0
+Stdout (first 500 chars): -orru-rv
+4Jso
+Government of India
+epod togo;.D
+Unique Identification Authority of India
+0+5/ Enrolment No.: 2824/02071/25107
+To
+Somala Sai Pavan Kumar
+SIC): Somala Sanjeeva Reddy
+1/9
+cuddapah Andhra Pradesh  516293
+9390544378
+/ Your Aadhaar No. :
+8625 3325 6604
+vro : 9114 8155 2252 2217
+e-9G306,
+Somala Sai Pavan Kumar Reddy
+8/DOB. 16/02/2002
+MALE
+8625 3325 6604
+AADHAAR
+1 INFORMATION
+OR XML/u*
+PVC
+12
+(VIDE
+004
+*006 0b
+Aadhaar is a proof of identity, not Of citizenship.
+Aadhaar is unique and sec
+Stderr: 
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpbsn54wim.pdf
+Original Name: aadhar.pdf
+Return Code: 0
+Stdout (first 500 chars): so
+Government of India
+etre3
+Unique Identification Authority of India
+Enrolment NO.: 0651/30097/72536
+To
+456 di
+Madd revula Bharath urnar Reddy
+Maddirevula Venkata Rami Retkiy.
+VTC: Kuppam.
+PO: Kuppam,
+District: Y. S. R,
+State: Andhra Pradesh.
+PIN Code: 516259,
+Mobile: 9701755846
+esg6 / Your Aadhaar No. :
+7133 4375 1665
+VID : 9134 4306 7016 4333
+e-9G30b,
+*800 OSS
+MaddirevtAa Bharath mar Re&iy
+36100B: 16/072003
+QR XML
+Aadhaar is proof of identity, not of citizenship
+Or date of birth, 't should b
+Stderr: 
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpx7nhapyp.jpeg
+Original Name: AAdhar_GovarthanNMIT.jpeg
+Return Code: 0
+Stdout (first 500 chars): Atla Govardhana Reddy
+DOB. OW1993
+2389 5415 4119
+040b,
+
+Stderr: 
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpp3fhg6t6.jpeg
+Original Name: WhatsApp Image 2026-04-30 at 11.44.28 AM.jpeg
+Return Code: 0
+Stdout (first 500 chars): Govern:nent of India
+Sirisetty Siva Prasad
+&DOB: 25/06/2002
+MALE
+3341 3347 2177
+VID : 9105 2240 9885 3168
+
+Stderr: 
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmp603fg521.jpeg
+Original Name: WhatsApp Image 2026-04-30 at 11.44.28 AM.jpeg
+Return Code: 0
+Stdout (first 500 chars): Govern:nent of India
+Sirisetty Siva Prasad
+&DOB: 25/06/2002
+MALE
+3341 3347 2177
+VID : 9105 2240 9885 3168
+
+Stderr: 
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpq7jre8mi.jpeg
+Original Name: WhatsApp Image 2026-04-30 at 11.44.28 AM.jpeg
+Return Code: 0
+Stdout (first 500 chars): Govern:nent of India
+Sirisetty Siva Prasad
+&DOB: 25/06/2002
+MALE
+3341 3347 2177
+VID : 9105 2240 9885 3168
+
+Stderr: 
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmphq8gycs4.jpeg
+Original Name: WhatsApp Image 2026-04-30 at 11.43.53 AM.jpeg
+Return Code: 0
+Stdout (first 500 chars): -orru-rv
+4Jso
+Government of India
+epod togo;.D
+Unique Identification Authority of India
+0+5/ Enrolment No.: 2824/02071/25107
+To
+Somala Sai Pavan Kumar
+SIC): Somala Sanjeeva Reddy
+1/9
+cuddapah Andhra Pradesh  516293
+9390544378
+/ Your Aadhaar No. :
+8625 3325 6604
+vro : 9114 8155 2252 2217
+e-9G306,
+Somala Sai Pavan Kumar Reddy
+8/DOB. 16/02/2002
+MALE
+8625 3325 6604
+AADHAAR
+1 INFORMATION
+OR XML/u*
+PVC
+12
+(VIDE
+004
+*006 0b
+Aadhaar is a proof of identity, not Of citizenship.
+Aadhaar is unique and sec
+Stderr: 
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpb6ykeew0.jpeg
+Original Name: AAdhar_GovarthanNMIT.jpeg
+Return Code: 0
+Stdout (first 500 chars): Atla Govardhana Reddy
+DOB. OW1993
+2389 5415 4119
+040b,
+
+Stderr: 
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmp1203t4yr.jpeg
+Original Name: bharat_aadhar.jpeg
+Return Code: 1
+Stdout (first 500 chars): 
+Stderr: C:\Users\Bharath kumar reddy\Desktop\User Management\backend\ocr_native.ps1 : OCR 
+Execution failed: Exception calling "Invoke" with "2" argument(s): "The component 
+cannot be found. (Exception from HRESULT: 0x88982F50)"
+    + CategoryInfo          : NotSpecified: (:) [Write-Error], WriteErrorExceptio 
+   n
+    + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.WriteErrorException,o 
+   cr_native.ps1
+ 
+
+
+--- PAN OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpwqjwrgzk.jpeg
+Original Name: bharat_pan.jpeg
+Return Code: 1
+Stdout (first 500 chars): 
+Stderr: C:\Users\Bharath kumar reddy\Desktop\User Management\backend\ocr_native.ps1 : OCR 
+Execution failed: Exception calling "Invoke" with "2" argument(s): "The component 
+cannot be found. (Exception from HRESULT: 0x88982F50)"
+    + CategoryInfo          : NotSpecified: (:) [Write-Error], WriteErrorExceptio 
+   n
+    + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.WriteErrorException,o 
+   cr_native.ps1
+ 
+
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmp2cfo7k_2.jpeg
+Original Name: bharat_aadhar.jpeg
+Return Code: 1
+Stdout (first 500 chars): 
+Stderr: C:\Users\Bharath kumar reddy\Desktop\User Management\backend\ocr_native.ps1 : OCR 
+Execution failed: Exception calling "Invoke" with "2" argument(s): "The component 
+cannot be found. (Exception from HRESULT: 0x88982F50)"
+    + CategoryInfo          : NotSpecified: (:) [Write-Error], WriteErrorExceptio 
+   n
+    + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.WriteErrorException,o 
+   cr_native.ps1
+ 
+
+
+--- PAN OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpvb_v5hyd.jpeg
+Original Name: priya_pan.jpeg
+Return Code: 1
+Stdout (first 500 chars): 
+Stderr: C:\Users\Bharath kumar reddy\Desktop\User Management\backend\ocr_native.ps1 : OCR 
+Execution failed: Exception calling "Invoke" with "2" argument(s): "The component 
+cannot be found. (Exception from HRESULT: 0x88982F50)"
+    + CategoryInfo          : NotSpecified: (:) [Write-Error], WriteErrorExceptio 
+   n
+    + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.WriteErrorException,o 
+   cr_native.ps1
+ 
+
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmp6eob60e3.jpeg
+Original Name: Bharat_AADHAR.jpeg
+Return Code: 0
+Stdout (first 500 chars): *800
+Maddirevula Bharath mar Reiy
+36100B: 16/072003
+QR XML
+Aadhaar is proof of identity, not of citizenship
+Or date of birth. 't should be used with verification (online
+authentication, or scanning Of QR code / XMLI.
+7133 4375 1665
+
+Stderr: 
+
+--- PAN OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpwab3gcrj.jpeg
+Original Name: Pan.jpeg
+Return Code: 0
+Stdout (first 500 chars): INCOME TAX DEPARTMENT
+GOVT OF INDIA
+Permanent Account Number Card
+EVQPM7256B
+MADDIREVULA BHARATH KUMAR REDDY
+1 Father's Name
+VENKATA RAMI REDDY
+Date of Biff
+16/07/2003
+I Signature
+
+Stderr: 
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpg6p4extx.jpeg
+Original Name: Aadhar_krishnaNMit.jpeg
+Return Code: 0
+Stdout (first 500 chars): realme
+2026 02 24 1017
+
+Stderr: 
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmp6ryety66.jpeg
+Original Name: WhatsApp Image 2026-04-30 at 11.44.28 AM.jpeg
+Return Code: 0
+Stdout (first 500 chars): Govern:nent of India
+Sirisetty Siva Prasad
+&DOB: 25/06/2002
+MALE
+3341 3347 2177
+VID : 9105 2240 9885 3168
+
+Stderr: 
+
+--- PAN OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpg_8wqtv7.jpeg
+Original Name: Pan.jpeg
+Return Code: 0
+Stdout (first 500 chars): INCOME TAX DEPARTMENT
+GOVT OF INDIA
+Permanent Account Number Card
+EVQPM7256B
+MADDIREVULA BHARATH KUMAR REDDY
+1 Father's Name
+VENKATA RAMI REDDY
+Date of Biff
+16/07/2003
+I Signature
+
+Stderr: 
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpdkil7s6n.jpeg
+Original Name: WhatsApp Image 2026-04-30 at 11.43.53 AM.jpeg
+Return Code: 0
+Stdout (first 500 chars): -orru-rv
+4Jso
+Government of India
+epod togo;.D
+Unique Identification Authority of India
+0+5/ Enrolment No.: 2824/02071/25107
+To
+Somala Sai Pavan Kumar
+SIC): Somala Sanjeeva Reddy
+1/9
+cuddapah Andhra Pradesh  516293
+9390544378
+/ Your Aadhaar No. :
+8625 3325 6604
+vro : 9114 8155 2252 2217
+e-9G306,
+Somala Sai Pavan Kumar Reddy
+8/DOB. 16/02/2002
+MALE
+8625 3325 6604
+AADHAAR
+1 INFORMATION
+OR XML/u*
+PVC
+12
+(VIDE
+004
+*006 0b
+Aadhaar is a proof of identity, not Of citizenship.
+Aadhaar is unique and sec
+Stderr: 
+
+--- PAN OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmp7g9xa30d.jpeg
+Original Name: SAI pan.jpeg
+Return Code: 0
+Stdout (first 500 chars): *LINCOMETXDEPARTMENT
+GOVT. OF INDIA
+Permanent Account Number Card
+GIKPP5229J
+Name
+SOMALA SAI PAVAN KUMAR REDDY
+1 Father's Name
+SOMALA SANJEEV REDDY
+1 Date of Birth
+16/02/2002
+1 Signature
+01646
+
+Stderr: 
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpzorpuzjj.jpeg
+Original Name: aadhar_Ashok.jpeg
+Return Code: 0
+Stdout (first 500 chars): Government of India
+(&90Q_) *sod tooo
+Unique Identification Authority of India
+/ Enrollment No, : 2935/80010/00964
+To
+Mewa Ashok Kumar Reddy
+SO: Ramireddy,
+2-74,
+NELATURU VILLAGE,
+MADDIPADU MANDALAM,
+VTC: Nelatur, PO: Nelaturu,
+Sub District: Maddipadu, District: Prakasam,
+State: Andhra Pradesh, PIN Code: 523211,
+Mobile: 7207496576
+KF720949500Fl
+5 ug6 I Your Aadhaar No. :
+9588 5431 7071
+ug6,
+
+Stderr: 
+
+--- PAN OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmp2h5nzec7.jpeg
+Original Name: SAI pan.jpeg
+Return Code: 0
+Stdout (first 500 chars): *LINCOMETXDEPARTMENT
+GOVT. OF INDIA
+Permanent Account Number Card
+GIKPP5229J
+Name
+SOMALA SAI PAVAN KUMAR REDDY
+1 Father's Name
+SOMALA SANJEEV REDDY
+1 Date of Birth
+16/02/2002
+1 Signature
+01646
+
+Stderr: 
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpokmy90bk.jpeg
+Original Name: WhatsApp Image 2026-04-30 at 11.43.53 AM.jpeg
+Return Code: 0
+Stdout (first 500 chars): -orru-rv
+4Jso
+Government of India
+epod togo;.D
+Unique Identification Authority of India
+0+5/ Enrolment No.: 2824/02071/25107
+To
+Somala Sai Pavan Kumar
+SIC): Somala Sanjeeva Reddy
+1/9
+cuddapah Andhra Pradesh  516293
+9390544378
+/ Your Aadhaar No. :
+8625 3325 6604
+vro : 9114 8155 2252 2217
+e-9G306,
+Somala Sai Pavan Kumar Reddy
+8/DOB. 16/02/2002
+MALE
+8625 3325 6604
+AADHAAR
+1 INFORMATION
+OR XML/u*
+PVC
+12
+(VIDE
+004
+*006 0b
+Aadhaar is a proof of identity, not Of citizenship.
+Aadhaar is unique and sec
+Stderr: 
+
+--- PAN OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpujz147y8.jpeg
+Original Name: SAI pan.jpeg
+Return Code: 0
+Stdout (first 500 chars): *LINCOMETXDEPARTMENT
+GOVT. OF INDIA
+Permanent Account Number Card
+GIKPP5229J
+Name
+SOMALA SAI PAVAN KUMAR REDDY
+1 Father's Name
+SOMALA SANJEEV REDDY
+1 Date of Birth
+16/02/2002
+1 Signature
+01646
+
+Stderr: 
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpo7x08dta.jpeg
+Original Name: Bharat_AADHAR.jpeg
+Return Code: 0
+Stdout (first 500 chars): *800
+Maddirevula Bharath mar Reiy
+36100B: 16/072003
+QR XML
+Aadhaar is proof of identity, not of citizenship
+Or date of birth. 't should be used with verification (online
+authentication, or scanning Of QR code / XMLI.
+7133 4375 1665
+
+Stderr: 
+
+--- PAN OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpx9qmuliv.jpeg
+Original Name: Pan.jpeg
+Return Code: 0
+Stdout (first 500 chars): INCOME TAX DEPARTMENT
+GOVT OF INDIA
+Permanent Account Number Card
+EVQPM7256B
+MADDIREVULA BHARATH KUMAR REDDY
+1 Father's Name
+VENKATA RAMI REDDY
+Date of Biff
+16/07/2003
+I Signature
+
+Stderr: 
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpb3wn3txa.jpeg
+Original Name: Bharat_AADHAR.jpeg
+Return Code: 0
+Stdout (first 500 chars): *800
+Maddirevula Bharath mar Reiy
+36100B: 16/072003
+QR XML
+Aadhaar is proof of identity, not of citizenship
+Or date of birth. 't should be used with verification (online
+authentication, or scanning Of QR code / XMLI.
+7133 4375 1665
+
+Stderr: 
+
+--- PAN OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpc0s__6x4.jpeg
+Original Name: SAI pan.jpeg
+Return Code: 0
+Stdout (first 500 chars): *LINCOMETXDEPARTMENT
+GOVT. OF INDIA
+Permanent Account Number Card
+GIKPP5229J
+Name
+SOMALA SAI PAVAN KUMAR REDDY
+1 Father's Name
+SOMALA SANJEEV REDDY
+1 Date of Birth
+16/02/2002
+1 Signature
+01646
+
+Stderr: 
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpemhf6zpn.jpeg
+Original Name: WhatsApp Image 2026-04-30 at 11.43.53 AM.jpeg
+Return Code: 0
+Stdout (first 500 chars): -orru-rv
+4Jso
+Government of India
+epod togo;.D
+Unique Identification Authority of India
+0+5/ Enrolment No.: 2824/02071/25107
+To
+Somala Sai Pavan Kumar
+SIC): Somala Sanjeeva Reddy
+1/9
+cuddapah Andhra Pradesh  516293
+9390544378
+/ Your Aadhaar No. :
+8625 3325 6604
+vro : 9114 8155 2252 2217
+e-9G306,
+Somala Sai Pavan Kumar Reddy
+8/DOB. 16/02/2002
+MALE
+8625 3325 6604
+AADHAAR
+1 INFORMATION
+OR XML/u*
+PVC
+12
+(VIDE
+004
+*006 0b
+Aadhaar is a proof of identity, not Of citizenship.
+Aadhaar is unique and sec
+Stderr: 
+
+--- PAN OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpjian8lu4.jpeg
+Original Name: SAI pan.jpeg
+Return Code: 0
+Stdout (first 500 chars): *LINCOMETXDEPARTMENT
+GOVT. OF INDIA
+Permanent Account Number Card
+GIKPP5229J
+Name
+SOMALA SAI PAVAN KUMAR REDDY
+1 Father's Name
+SOMALA SANJEEV REDDY
+1 Date of Birth
+16/02/2002
+1 Signature
+01646
+
+Stderr: 
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpynlhoiwg.jpeg
+Original Name: WhatsApp Image 2026-04-30 at 11.43.53 AM.jpeg
+Return Code: 0
+Stdout (first 500 chars): -orru-rv
+4Jso
+Government of India
+epod togo;.D
+Unique Identification Authority of India
+0+5/ Enrolment No.: 2824/02071/25107
+To
+Somala Sai Pavan Kumar
+SIC): Somala Sanjeeva Reddy
+1/9
+cuddapah Andhra Pradesh  516293
+9390544378
+/ Your Aadhaar No. :
+8625 3325 6604
+vro : 9114 8155 2252 2217
+e-9G306,
+Somala Sai Pavan Kumar Reddy
+8/DOB. 16/02/2002
+MALE
+8625 3325 6604
+AADHAAR
+1 INFORMATION
+OR XML/u*
+PVC
+12
+(VIDE
+004
+*006 0b
+Aadhaar is a proof of identity, not Of citizenship.
+Aadhaar is unique and sec
+Stderr: 
+
+--- PAN OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmptbf8qv2y.jpeg
+Original Name: SAI pan.jpeg
+Return Code: 0
+Stdout (first 500 chars): *LINCOMETXDEPARTMENT
+GOVT. OF INDIA
+Permanent Account Number Card
+GIKPP5229J
+Name
+SOMALA SAI PAVAN KUMAR REDDY
+1 Father's Name
+SOMALA SANJEEV REDDY
+1 Date of Birth
+16/02/2002
+1 Signature
+01646
+
+Stderr: 
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpw5se4pi6.jpeg
+Original Name: WhatsApp Image 2026-04-30 at 11.43.53 AM.jpeg
+Return Code: 0
+Stdout (first 500 chars): -orru-rv
+4Jso
+Government of India
+epod togo;.D
+Unique Identification Authority of India
+0+5/ Enrolment No.: 2824/02071/25107
+To
+Somala Sai Pavan Kumar
+SIC): Somala Sanjeeva Reddy
+1/9
+cuddapah Andhra Pradesh  516293
+9390544378
+/ Your Aadhaar No. :
+8625 3325 6604
+vro : 9114 8155 2252 2217
+e-9G306,
+Somala Sai Pavan Kumar Reddy
+8/DOB. 16/02/2002
+MALE
+8625 3325 6604
+AADHAAR
+1 INFORMATION
+OR XML/u*
+PVC
+12
+(VIDE
+004
+*006 0b
+Aadhaar is a proof of identity, not Of citizenship.
+Aadhaar is unique and sec
+Stderr: 
+
+--- PAN OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpc8cid83k.jpeg
+Original Name: Krishna PAN.jpeg
+Return Code: 0
+Stdout (first 500 chars): INCOME TAX DEPARTMENT
+GOVT. OF INDIA
+Permanent Account Number Card
+DARPA7401K
+I Name
+AKKARAPALLI CHENCHU KRISHNA REDDY
+Father's Name
+CHANDRASEKHAR REDDY AKKARAPALLI
+Date of Birth
+09112018
+21/04/1999
+I Signature
+
+Stderr: 
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmp2ltoseba.jpeg
+Original Name: Aadhar_krishnaNMit.jpeg
+Return Code: 0
+Stdout (first 500 chars): realme
+2026 02 24 1017
+
+Stderr: 
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmp9dhrk3e_.jpeg
+Original Name: WhatsApp Image 2026-04-30 at 11.43.53 AM.jpeg
+Return Code: 0
+Stdout (first 500 chars): -orru-rv
+4Jso
+Government of India
+epod togo;.D
+Unique Identification Authority of India
+0+5/ Enrolment No.: 2824/02071/25107
+To
+Somala Sai Pavan Kumar
+SIC): Somala Sanjeeva Reddy
+1/9
+cuddapah Andhra Pradesh  516293
+9390544378
+/ Your Aadhaar No. :
+8625 3325 6604
+vro : 9114 8155 2252 2217
+e-9G306,
+Somala Sai Pavan Kumar Reddy
+8/DOB. 16/02/2002
+MALE
+8625 3325 6604
+AADHAAR
+1 INFORMATION
+OR XML/u*
+PVC
+12
+(VIDE
+004
+*006 0b
+Aadhaar is a proof of identity, not Of citizenship.
+Aadhaar is unique and sec
+Stderr: 
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmp7och4mrd.jpeg
+Original Name: WhatsApp Image 2026-04-30 at 11.43.53 AM.jpeg
+Return Code: 0
+Stdout (first 500 chars): -orru-rv
+4Jso
+Government of India
+epod togo;.D
+Unique Identification Authority of India
+0+5/ Enrolment No.: 2824/02071/25107
+To
+Somala Sai Pavan Kumar
+SIC): Somala Sanjeeva Reddy
+1/9
+cuddapah Andhra Pradesh  516293
+9390544378
+/ Your Aadhaar No. :
+8625 3325 6604
+vro : 9114 8155 2252 2217
+e-9G306,
+Somala Sai Pavan Kumar Reddy
+8/DOB. 16/02/2002
+MALE
+8625 3325 6604
+AADHAAR
+1 INFORMATION
+OR XML/u*
+PVC
+12
+(VIDE
+004
+*006 0b
+Aadhaar is a proof of identity, not Of citizenship.
+Aadhaar is unique and sec
+Stderr: 
+
+--- PAN OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpulhjpi5z.jpeg
+Original Name: SAI pan.jpeg
+Return Code: 0
+Stdout (first 500 chars): *LINCOMETXDEPARTMENT
+GOVT. OF INDIA
+Permanent Account Number Card
+GIKPP5229J
+Name
+SOMALA SAI PAVAN KUMAR REDDY
+1 Father's Name
+SOMALA SANJEEV REDDY
+1 Date of Birth
+16/02/2002
+1 Signature
+01646
+
+Stderr: 
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpnl2q57ph.jpeg
+Original Name: Aadhar_krishnaNMit.jpeg
+Return Code: 0
+Stdout (first 500 chars): realme
+2026 02 24 1017
+
+Stderr: 
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpvimj9qhb.jpeg
+Original Name: WhatsApp Image 2026-04-30 at 11.44.28 AM.jpeg
+Return Code: 0
+Stdout (first 500 chars): Govern:nent of India
+Sirisetty Siva Prasad
+&DOB: 25/06/2002
+MALE
+3341 3347 2177
+VID : 9105 2240 9885 3168
+
+Stderr: 
+
+--- OCR RUN ---
+Image: C:\Users\BHARAT~1\AppData\Local\Temp\tmpkqmfu4eq.jpeg
+Original Name: Aadhar_krishnaNMit.jpeg
+Return Code: 0
+Stdout (first 500 chars): realme
+2026 02 24 1017
+
+Stderr: 
